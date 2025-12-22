@@ -235,6 +235,7 @@ class MainActivity : PassphraseRequiredActivity(), VoiceNoteMediaControllerOwner
 
   @OptIn(ExperimentalMaterial3AdaptiveApi::class)
   override fun onCreate(savedInstanceState: Bundle?, ready: Boolean) {
+    println("Hello from Signal MainActivity!")
     AppStartup.getInstance().onCriticalRenderEventStart()
 
     enableEdgeToEdge(
